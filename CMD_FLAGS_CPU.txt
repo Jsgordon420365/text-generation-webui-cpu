@@ -1,0 +1,33 @@
+# CPU-Only Configuration for Windows 11
+# This file contains optimized settings for running on CPU without GPU acceleration
+
+# Network access - ALWAYS enabled for LAN access
+--listen
+--listen-host 0.0.0.0
+--listen-port 7860
+--auto-launch
+
+# Use llama.cpp loader for GGUF models (best for CPU)
+--loader llama.cpp
+--cpu
+
+# Memory management for CPU usage
+--cpu-memory 8
+--no-cache
+
+# Additional model directories (your existing models)
+--model-dir C:\Users\gordo\llama.cpp\models
+--model-dir C:\github\text-generation-webui\models
+
+# GGUF optimization settings
+--threads 8
+--n_ctx 4096
+--n_batch 512
+--no-mmap
+
+# Trust remote code for advanced models
+--trust-remote-code
+
+# Note: This configuration prioritizes stability and network access
+# Perfect for local server deployment on Windows 11 Home
+# Models available from multiple directories
