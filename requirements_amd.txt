@@ -1,4 +1,4 @@
-accelerate==0.25.*
+accelerate==1.13.*
 colorama
 datasets
 einops
