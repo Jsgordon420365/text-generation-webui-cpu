@@ -16,7 +16,7 @@ Pillow>=9.5.0
 pyyaml
 requests
 rich
-safetensors==0.4.*
+safetensors==0.7.*
 scipy
 sentencepiece
 tensorboard
